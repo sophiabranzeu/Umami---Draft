@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UMAMI AMORE – Meny</title>
+  <!-- Google Fonts: PT Serif (rubriker) & Open Sans (brödtext) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <img src="images/logotyp.png" alt="UMAMI AMORE logotyp" class="logo-img">
+      </a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Hem</a></li>
+          <li class="dropdown">
+            <a href="meny.html" class="active">Meny &#9662;</a>
+            <ul class="dropdown-menu">
+              <li><a href="#italian-fusion-rolls">Italian Fusion Rolls</a></li>
+              <li><a href="#signature-bites">Signature Bites &amp; Nigiri</a></li>
+              <li><a href="#kombo-boxar">Kombo Boxar</a></li>
+              <li><a href="#dryckesmeny">Dryckesmeny</a></li>
+            </ul>
+          </li>
+          <li><a href="boka.html">Boka Bord</a></li>
+          <li><a href="index.html#oppettider">Öppettider</a></li>
+          <li><a href="#kontakt">Kontakta Oss</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Page Header -->
+    <section class="page-header">
+      <h1>Vår Meny</h1>
+      <p>
+        Utforska vår meny av nyskapande fusion-sushi, handgjorda makirullar och eleganta
+        smårätter. Allt tillagas med omsorg, precision och en stor dos kreativitet.
+      </p>
+    </section>
+
+    <!-- Menu Section 1: Italian Fusion Rolls (Picture LEFT, Dishes RIGHT) -->
+    <section class="section" id="italian-fusion-rolls">
+      <div class="container two-columns">
+        <div class="column">
+          <img src="images/sushi-rolls.webp" alt="Italian Fusion Rolls på en mörk tallrik">
+        </div>
+
+        <div class="column">
+          <h2 class="section-title">Italian Fusion Rolls (8 bitar)</h2>
+          <p class="menu-subtitle">Vår signatur-sushi rullad i chark eller grönsaker istället för alger.</p>
+
+          <div class="menu-item">
+            <div class="menu-item-header">
+              <h3>Prosciutto &amp; Mozzarella Roll</h3>
+              <span class="price">185 kr</span>
+            </div>
+            <p>Lufttorkad skinka (ersätter nori-alger), krämig mozzarella, soltorkade tomater, toppad med grön pesto, färsk basilika och rostade pinjenötter.</p>
+          </div>
+
+          <div class="menu-item">
+            <div class="menu-item-header">
+              <h3>Zucchini &amp; Pesto Roll (Vegetarisk)</h3>
+              <span class="price">165 kr</span>
+            </div>
+            <p>Tunna skivor av zucchini, krämig ost, soltorkade tomater, kapris, toppad med pesto och färsk basilika.</p>
+          </div>
+
+          <div class="menu-item">
+            <div class="menu-item-header">
+              <h3>Saffransrisrulle (Risotto Milano)</h3>
+              <span class="price">195 kr</span>
+            </div>
+            <p>Saffransrisotto med kronärtskocka och krämig fyllning, omsluten av krispig pancetta.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu Section 2: Signature Bites & Nigiri (Dishes LEFT, Picture RIGHT) -->
+    <section class="section section-bordered" id="signature-bites">
+      <div class="container two-columns">
+        <div class="column">
+          <h2 class="section-title">Signature Bites &amp; Nigiri</h2>
+          <p class="menu-subtitle">Styckpris / 2-pack – Innovativa italienska smårätter i japanskt format.</p>
+
+          <div class="menu-item">
+            <div class="menu-item-header">
+              <h3>Focaccia-Nigiri (2 st)</h3>
+              <span class="price">95 kr</span>
+            </div>
+            <p>Ugnsbakad focaccia toppad med lyxig mortadella, krämig pesto och hackade pistagenötter.</p>
+          </div>
+
+          <div class="menu-item">
+            <div class="menu-item-header">
+              <h3>Porchetta-Gunkan (2 st)</h3>
+              <span class="price">115 kr</span>
+            </div>
+            <p>Klassisk ugnsbakad fläskkarré (porchetta) serverad på en bädd av sushiris.</p>
+          </div>
+
+          <div class="menu-item">
+            <div class="menu-item-header">
+              <h3>Arancini-Bit (3 st)</h3>
+              <span class="price">85 kr</span>
+            </div>
+            <p>Friterade sicilianska risbollar toppade med fyllig tomatsås och färsk basilika.</p>
+          </div>
+
+          <div class="menu-item">
+            <div class="menu-item-header">
+              <h3>Lasagnette-Rulle (2 st)</h3>
+              <span class="price">110 kr</span>
+            </div>
+            <p>Klassisk lasagne med köttfärssås, inlindad i ett krispigt pastablad och toppad med riven parmesan.</p>
+          </div>
+        </div>
+
+        <div class="column">
+          <img src="images/croquettes.webp" alt="Signature Bites och Arancini på skiffertallrik">
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu Section 3: Kombo Boxar (Picture LEFT, Dishes RIGHT) -->
+    <section class="section section-bordered" id="kombo-boxar">
+      <div class="container two-columns">
+        <div class="column">
+          <img src="images/assorted-appetizers.webp" alt="Kombo-Box med blandade italiensk-japanska fusionrätter">
+        </div>
+
+        <div class="column">
+          <h2 class="section-title">Kombo-Boxar</h2>
+          <p class="menu-subtitle">Det bästa sättet att uppleva hela menyn.</p>
+
+          <div class="menu-item">
+            <div class="menu-item-header">
+              <h3>Piccolo Box (9 bitar)</h3>
+              <span class="price">245 kr</span>
+            </div>
+            <p>4 st Prosciutto Rolls, 2 st Focaccia-Nigiri, 3 st Arancini-bitar.</p>
+          </div>
+
+          <div class="menu-item">
+            <div class="menu-item-header">
+              <h3>Grande Box (14 bitar)</h3>
+              <span class="price">365 kr</span>
+            </div>
+            <p>4 st Prosciutto Rolls, 4 st Saffransrisrullar, 2 st Porchetta-Gunkan, 2 st Lasagnette-rullar, 2 st Focaccia-Nigiri.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu Section 4: Dryckesmeny (List with prices and descriptions) -->
+    <section class="section section-bordered" id="dryckesmeny">
+      <div class="container drinks-box">
+        <div class="section-title-center">
+          <h2 class="section-title">Dryckesmeny</h2>
+        </div>
+
+        <!-- Signature Cocktails -->
+        <div class="drink-category">
+          <h3 class="drink-category-title">Signature Cocktails</h3>
+          <p class="menu-subtitle">Italiensk passion möter japansk elegans.</p>
+
+          <div class="menu-item">
+            <div class="menu-item-header">
+              <h3>Yuzu Spritz</h3>
+              <span class="price">145 kr</span>
+            </div>
+            <p>En frisk twist på italiensk Aperol Spritz med japansk yuzu, prosecco och soda.</p>
+          </div>
+
+          <div class="menu-item">
+            <div class="menu-item-header">
+              <h3>Sakura Martini</h3>
+              <span class="price">155 kr</span>
+            </div>
+            <p>En elegant cocktail med gin, körsbärsblomssirap, citron och en hint av fläder.</p>
+          </div>
+
+          <div class="menu-item">
+            <div class="menu-item-header">
+              <h3>Limoncello Sour</h3>
+              <span class="price">145 kr</span>
+            </div>
+            <p>Italiensk limoncello möter japansk yuzu i en frisk och syrlig cocktail.</p>
+          </div>
+        </div>
+
+        <!-- Vin & Bubbel -->
+        <div class="drink-category">
+          <h3 class="drink-category-title">Vin &amp; Bubbel</h3>
+          <p class="menu-subtitle">Utvalda italienska favoriter.</p>
+
+          <div class="menu-item">
+            <div class="menu-item-header">
+              <h3>Prosecco</h3>
+              <span class="price">105 kr/glas</span>
+            </div>
+            <p>Friskt och fruktigt mousserande vin med toner av päron och citrus.</p>
+          </div>
+
+          <div class="menu-item">
+            <div class="menu-item-header">
+              <h3>Pinot Grigio</h3>
+              <span class="price">115 kr/glas</span>
+            </div>
+            <p>Friskt vitt vin med inslag av gröna äpplen och citrus.</p>
+          </div>
+
+          <div class="menu-item">
+            <div class="menu-item-header">
+              <h3>Chianti</h3>
+              <span class="price">125 kr/glas</span>
+            </div>
+            <p>Italienskt rött vin med toner av körsbär och kryddor.</p>
+          </div>
+        </div>
+
+        <!-- Öl & Sake -->
+        <div class="drink-category">
+          <h3 class="drink-category-title">Öl &amp; Sake</h3>
+
+          <div class="menu-item">
+            <div class="menu-item-header">
+              <h3>Asahi Super Dry</h3>
+              <span class="price">85 kr</span>
+            </div>
+            <p>Japansk ljus lager med frisk och torr karaktär.</p>
+          </div>
+
+          <div class="menu-item">
+            <div class="menu-item-header">
+              <h3>Peroni Nastro Azzurro</h3>
+              <span class="price">85 kr</span>
+            </div>
+            <p>Italiensk ljus lager med balanserad beska.</p>
+          </div>
+
+          <div class="menu-item">
+            <div class="menu-item-header">
+              <h3>Japansk sake</h3>
+              <span class="price">95 kr/glas</span>
+            </div>
+            <p>Traditionellt japanskt risvin med mjuk och rund smak.</p>
+          </div>
+        </div>
+
+        <!-- Alkoholfritt -->
+        <div class="drink-category">
+          <h3 class="drink-category-title">Alkoholfritt</h3>
+
+          <div class="menu-item">
+            <div class="menu-item-header">
+              <h3>Yuzu Lemonade</h3>
+              <span class="price">65 kr</span>
+            </div>
+            <p>Frisk lemonad med japansk yuzu, citron och soda.</p>
+          </div>
+
+          <div class="menu-item">
+            <div class="menu-item-header">
+              <h3>Italiensk läsk</h3>
+              <span class="price">45 kr</span>
+            </div>
+            <p>San Pellegrino Limonata eller Aranciata.</p>
+          </div>
+
+          <div class="menu-item">
+            <div class="menu-item-header">
+              <h3>Mineralvatten</h3>
+              <span class="price">35 kr</span>
+            </div>
+            <p>Naturellt eller kolsyrat.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" id="kontakt">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h3>Kontakt</h3>
+        <p>Vi ses på UMAMI AMORE.</p>
+        <p>E-post: <a href="mailto:kontakt@umamiamore.se" class="footer-link">kontakt@umamiamore.se</a></p>
+        <p>Telefon: 08-324 76 58</p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Adress</h3>
+        <p>Biblioteksgatan 11</p>
+        <p>111 46 Stockholm</p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Följ oss</h3>
+        <ul class="social-links">
+          <li><a href="https://instagram.com/umamiamore" target="_blank">Instagram – @umamiamore</a></li>
+          <li><a href="https://facebook.com/umamiamore" target="_blank">Facebook – @umamiamore</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 UMAMI AMORE. Alla rättigheter förbehållna.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

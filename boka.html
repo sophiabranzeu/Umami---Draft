@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UMAMI AMORE – Boka Bord</title>
+  <!-- Google Fonts: PT Serif (rubriker) & Open Sans (brödtext) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <img src="images/logotyp.png" alt="UMAMI AMORE logotyp" class="logo-img">
+      </a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Hem</a></li>
+          <li class="dropdown">
+            <a href="meny.html">Meny &#9662;</a>
+            <ul class="dropdown-menu">
+              <li><a href="meny.html#italian-fusion-rolls">Italian Fusion Rolls</a></li>
+              <li><a href="meny.html#signature-bites">Signature Bites &amp; Nigiri</a></li>
+              <li><a href="meny.html#kombo-boxar">Kombo Boxar</a></li>
+              <li><a href="meny.html#dryckesmeny">Dryckesmeny</a></li>
+            </ul>
+          </li>
+          <li><a href="boka.html" class="active">Boka Bord</a></li>
+          <li><a href="index.html#oppettider">Öppettider</a></li>
+          <li><a href="#kontakt">Kontakta Oss</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Page Header -->
+    <section class="page-header page-header-exterior">
+      <h1>Boka Bord</h1>
+      <p>Välkommen till UMAMI AMORE. Fyll i formuläret nedan för att reservera ditt bord.</p>
+    </section>
+
+    <!-- Simple Booking Form -->
+    <section class="section">
+      <div class="container">
+        <form class="booking-form" action="#" method="post">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="datum">Datum</label>
+              <input type="date" id="datum" name="datum" required>
+            </div>
+
+            <div class="form-group">
+              <label for="tid">Tid</label>
+              <input type="time" id="tid" name="tid" required>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="gaster">Antal gäster</label>
+            <input type="number" id="gaster" name="gaster" min="1" max="12" value="2" required>
+          </div>
+
+          <div class="form-group">
+            <label for="namn">Namn</label>
+            <input type="text" id="namn" name="namn" placeholder="För- och efternamn" required>
+          </div>
+
+          <div class="form-group">
+            <label for="epost">E-post</label>
+            <input type="email" id="epost" name="epost" placeholder="namn@exempel.se" required>
+          </div>
+
+          <div class="form-group">
+            <label for="meddelande">Övriga önskemål</label>
+            <textarea id="meddelande" name="meddelande" rows="4" placeholder="Allergier, barnstol eller annat vi bör känna till..."></textarea>
+          </div>
+
+          <button type="submit" class="btn">Boka Bord</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" id="kontakt">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h3>Kontakt</h3>
+        <p>Vi ses på UMAMI AMORE.</p>
+        <p>E-post: <a href="mailto:kontakt@umamiamore.se" class="footer-link">kontakt@umamiamore.se</a></p>
+        <p>Telefon: 08-324 76 58</p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Adress</h3>
+        <p>Biblioteksgatan 11</p>
+        <p>111 46 Stockholm</p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Följ oss</h3>
+        <ul class="social-links">
+          <li><a href="https://instagram.com/umamiamore" target="_blank">Instagram – @umamiamore</a></li>
+          <li><a href="https://facebook.com/umamiamore" target="_blank">Facebook – @umamiamore</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 UMAMI AMORE. Alla rättigheter förbehållna.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

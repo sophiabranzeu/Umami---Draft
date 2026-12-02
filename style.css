@@ -1,0 +1,554 @@
+/* =========================================
+   UMAMI AMORE - Grafisk profil (Ljust läge)
+   Färger (endast dessa tre från briefen):
+   - Creme (bakgrund):        #F2E9DC
+   - Espressobrun (text/bar): #251D1B
+   - Vinröd (detaljer/knapp): #752F37
+
+   Typsnitt (endast dessa två):
+   - Rubriker: PT Serif
+   - Brödtext: Open Sans
+   ========================================= */
+
+/* =========================================
+   Basic Reset & Global Styles
+   ========================================= */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Open Sans", sans-serif;
+  line-height: 1.7;
+  color: #251D1B;
+  background-color: #F2E9DC;
+}
+
+h1, h2, h3 {
+  font-family: "PT Serif", serif;
+  font-weight: 400;
+  color: #251D1B;
+}
+
+/* Keep anchor targets visible below the sticky navbar */
+section[id],
+div[id],
+footer[id] {
+  scroll-margin-top: 90px;
+}
+
+/* =========================================
+   Navbar & Dropdown Menu
+   ========================================= */
+.navbar {
+  background-color: #251D1B;
+  border-bottom: 2px solid #752F37;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.nav-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 76px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.logo-img {
+  height: 48px;
+  width: auto;
+  display: block;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 28px;
+  align-items: center;
+}
+
+.nav-links > li {
+  position: relative;
+}
+
+.nav-links > li > a {
+  display: block;
+  color: #F2E9DC;
+  text-decoration: none;
+  font-size: 15px;
+  padding: 25px 4px;
+  border-bottom: 2px solid transparent;
+}
+
+.nav-links > li > a:hover,
+.nav-links > li > a.active {
+  border-bottom-color: #752F37;
+}
+
+/* Dropdown menu under Meny */
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: #251D1B;
+  border: 1px solid #752F37;
+  list-style: none;
+  min-width: 240px;
+  padding: 8px 0;
+}
+
+.dropdown:hover .dropdown-menu {
+  display: block;
+}
+
+.dropdown-menu li a {
+  display: block;
+  padding: 10px 18px;
+  color: #F2E9DC;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.dropdown-menu li a:hover {
+  text-decoration: underline;
+}
+
+/* =========================================
+   Buttons
+   ========================================= */
+.btn {
+  display: inline-block;
+  background-color: #752F37;
+  color: #F2E9DC;
+  padding: 14px 34px;
+  text-decoration: none;
+  border-radius: 4px;
+  font-family: "Open Sans", sans-serif;
+  font-size: 15px;
+  letter-spacing: 0.5px;
+  border: 1px solid #752F37;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: #251D1B;
+  color: #F2E9DC;
+  border-color: #251D1B;
+}
+
+/* =========================================
+   Home Page: Hero
+   ========================================= */
+.hero {
+  background-image: linear-gradient(rgba(37, 29, 27, 0.58), rgba(37, 29, 27, 0.68)),
+    url("images/restaurant-interior.webp");
+  background-size: cover;
+  background-position: center;
+  min-height: 540px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 40px 20px;
+  border-bottom: 3px solid #752F37;
+}
+
+.hero-content {
+  max-width: 700px;
+}
+
+.hero h1 {
+  font-size: 50px;
+  margin-bottom: 16px;
+  letter-spacing: 1px;
+  color: #F2E9DC;
+}
+
+.hero p {
+  font-size: 18px;
+  margin-bottom: 30px;
+  color: #F2E9DC;
+}
+
+.hero .btn:hover {
+  background-color: #F2E9DC;
+  color: #251D1B;
+  border-color: #F2E9DC;
+}
+
+/* =========================================
+   Page Header (Meny & Boka Bord)
+   ========================================= */
+.page-header {
+  background-color: #251D1B;
+  text-align: center;
+  padding: 60px 20px 50px;
+  border-bottom: 3px solid #752F37;
+}
+
+.page-header-exterior {
+  background-image: linear-gradient(rgba(37, 29, 27, 0.68), rgba(37, 29, 27, 0.72)),
+    url("images/restaurant-exterior.webp");
+  background-size: cover;
+  background-position: center;
+}
+
+.page-header h1 {
+  font-size: 42px;
+  margin-bottom: 10px;
+  color: #F2E9DC;
+}
+
+.page-header p {
+  font-size: 16px;
+  color: #F2E9DC;
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+/* =========================================
+   Sections & Column Layouts
+   ========================================= */
+.section {
+  padding: 75px 20px;
+}
+
+.section-bordered {
+  border-top: 1px solid rgba(37, 29, 27, 0.18);
+}
+
+.container {
+  max-width: 1050px;
+  margin: 0 auto;
+}
+
+.section-title {
+  font-size: 32px;
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #752F37;
+  display: inline-block;
+  color: #251D1B;
+}
+
+.section-title-center {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.two-columns {
+  display: flex;
+  gap: 50px;
+  align-items: center;
+}
+
+.two-columns-top {
+  align-items: flex-start;
+}
+
+.three-columns {
+  display: flex;
+  gap: 30px;
+}
+
+.column {
+  flex: 1;
+}
+
+.column p {
+  margin-bottom: 16px;
+  color: #251D1B;
+}
+
+.column img {
+  width: 100%;
+  height: 360px;
+  object-fit: cover;
+  border-radius: 6px;
+  display: block;
+}
+
+/* Value Cards (Våra tre värdeord) */
+.value-card {
+  flex: 1;
+  padding: 30px;
+  background-color: rgba(37, 29, 27, 0.04);
+  border: 1px solid rgba(37, 29, 27, 0.18);
+  border-radius: 6px;
+}
+
+.value-card h3 {
+  font-size: 24px;
+  margin-bottom: 12px;
+  color: #752F37;
+}
+
+.value-card p {
+  font-size: 15px;
+  margin-bottom: 0;
+  color: #251D1B;
+}
+
+/* Opening Hours Card */
+.hours-card {
+  padding: 32px;
+  background-color: rgba(37, 29, 27, 0.04);
+  border: 1px solid rgba(37, 29, 27, 0.18);
+  border-radius: 6px;
+}
+
+.hours-list {
+  list-style: none;
+  margin-top: 10px;
+}
+
+.hours-list li {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-bottom: 1px solid rgba(37, 29, 27, 0.15);
+  font-size: 15px;
+  color: #251D1B;
+}
+
+.hours-list li:last-child {
+  border-bottom: none;
+}
+
+/* =========================================
+   Menu Page: Dish & Drink Items
+   ========================================= */
+.menu-subtitle {
+  font-style: italic;
+  margin-bottom: 18px;
+  color: #752F37;
+}
+
+.drink-category {
+  margin-top: 38px;
+}
+
+.drink-category:first-of-type {
+  margin-top: 10px;
+}
+
+.drink-category-title {
+  font-size: 22px;
+  margin-bottom: 6px;
+  padding-bottom: 6px;
+  border-bottom: 2px solid #752F37;
+  color: #251D1B;
+}
+
+.menu-item {
+  padding: 16px 0;
+  border-bottom: 1px solid rgba(37, 29, 27, 0.15);
+}
+
+.menu-item:last-child {
+  border-bottom: none;
+}
+
+.menu-item-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 6px;
+}
+
+.menu-item h3 {
+  font-size: 20px;
+  color: #251D1B;
+}
+
+.price {
+  color: #752F37;
+  font-size: 16px;
+  font-weight: 600;
+  white-space: nowrap;
+  margin-left: 16px;
+}
+
+.menu-item p {
+  font-size: 14px;
+  color: #251D1B;
+  margin-bottom: 0;
+}
+
+.drinks-box {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+/* =========================================
+   Boka Bord Page: Simple Form
+   ========================================= */
+.booking-form {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 38px;
+  background-color: rgba(37, 29, 27, 0.04);
+  border: 1px solid rgba(37, 29, 27, 0.18);
+  border-radius: 6px;
+}
+
+.form-row {
+  display: flex;
+  gap: 16px;
+}
+
+.form-row .form-group {
+  flex: 1;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  font-size: 14px;
+  color: #251D1B;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 11px 12px;
+  border: 1px solid rgba(37, 29, 27, 0.35);
+  border-radius: 4px;
+  font-family: "Open Sans", sans-serif;
+  font-size: 15px;
+  background-color: #F2E9DC;
+  color: #251D1B;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: 2px solid #752F37;
+  border-color: #752F37;
+}
+
+.booking-form .btn {
+  width: 100%;
+}
+
+/* =========================================
+   Footer
+   ========================================= */
+.footer {
+  background-color: #251D1B;
+  border-top: 3px solid #752F37;
+  padding: 55px 20px 25px;
+}
+
+.footer-grid {
+  max-width: 1050px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  padding-bottom: 35px;
+  border-bottom: 1px solid rgba(242, 233, 220, 0.2);
+}
+
+.footer-col {
+  flex: 1;
+}
+
+.footer-col h3 {
+  font-size: 20px;
+  margin-bottom: 14px;
+  color: #F2E9DC;
+}
+
+.footer-col p {
+  font-size: 14px;
+  margin-bottom: 8px;
+  color: #F2E9DC;
+}
+
+.social-links {
+  list-style: none;
+}
+
+.social-links li {
+  margin-bottom: 8px;
+}
+
+.social-links a,
+.footer-link {
+  color: #F2E9DC;
+  text-decoration: none;
+  font-size: 14px;
+  border-bottom: 1px solid #752F37;
+  padding-bottom: 2px;
+}
+
+.social-links a:hover,
+.footer-link:hover {
+  border-bottom-color: #F2E9DC;
+}
+
+.footer-bottom {
+  text-align: center;
+  padding-top: 20px;
+  font-size: 13px;
+  color: #F2E9DC;
+}
+
+/* =========================================
+   Responsive Styles for Mobile Screens
+   ========================================= */
+@media (max-width: 768px) {
+  .nav-container {
+    flex-direction: column;
+    padding: 14px 16px;
+    gap: 10px;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 14px;
+  }
+
+  .nav-links > li > a {
+    padding: 8px 4px;
+  }
+
+  .hero h1 {
+    font-size: 34px;
+  }
+
+  .two-columns,
+  .three-columns,
+  .footer-grid,
+  .form-row {
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .column img {
+    height: 260px;
+  }
+}
